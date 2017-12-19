@@ -21,9 +21,9 @@
 ` git push origin master`
 
 ### 绑定
-10.
+8.
 `git push -u origin master`
 
 ### 推
-11.
+9.
 `git push`
